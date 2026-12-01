@@ -8,7 +8,7 @@ This repository holds only the packaged app. Get it from the
 
 ## Install
 
-1. Download `CHERRY-0.14.0-windows.zip` and extract the whole folder.
+1. Download `CHERRY-0.15.0-windows.zip` and extract the whole folder.
 2. Open `CHERRY.exe`. This early preview is not code-signed, so Windows SmartScreen may warn
    you. Continue only if you trust the download.
 3. In the **Models** tab, connect Anthropic or OpenAI with your own API key, or a local Ollama
